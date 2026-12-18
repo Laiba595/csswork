@@ -1,0 +1,56 @@
+*{
+
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+
+
+
+
+#parent{
+    height: 400px;
+    width: 400px;
+    display: flex;
+    flex-direction:row;
+    justify-content: center;
+    gap:20px; 
+    flex-wrap: wrap;
+    align-content: center; 
+    
+       
+    
+}
+div{
+    box-sizing: border-box;
+    border: 2px solid black;
+    
+}
+#child{
+
+    height: 75px;
+    width: 150px;
+    border-radius: 8px;
+    text-align:center ;
+    padding: 20px ;
+    background-color:aquamarine;
+    transition:all;
+    transition-duration: 1s;
+    transition-timing-function: step(5);
+    transition-delay:1s;
+
+    }
+#child:hover{
+    background-color:blue;
+    color:white;
+    font-size: 20px;
+    font-weight: bold;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+
+}
+
+    
+    
+
